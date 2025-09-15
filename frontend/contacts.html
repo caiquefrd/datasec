@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>DataSec - Contatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Meus Contatos</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Nome" required maxlength="100">
+      <input type="text" id="phone" placeholder="Telefone" required maxlength="100">
+      <button type="submit">Adicionar</button>
+    </form>
+    <div id="contactError" class="error"></div>
+    <ul id="contactsList"></ul>
+    <button id="logout">Sair</button>
+  </div>
+  <script src="crypto.js"></script>
+  <script src="contacts.js"></script>
+</body>
+</html>
